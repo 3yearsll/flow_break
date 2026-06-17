@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net" modified="2026-06-16T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="flowbreak-cover" name="FlowBreak Cover">
+    <mxGraphModel dx="1283" dy="383" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1283" pageHeight="383" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#B8F0D8;gradientColor=#C8F0C0;gradientDirection=east;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1283" height="383" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;opacity=55;" vertex="1" parent="1">
+          <mxGeometry x="622" y="42" width="224" height="224" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;opacity=78;rotation=-5;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="64" y="80" width="650" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=none;opacity=72;rotation=-5;arcSize=18;" vertex="1" parent="1">
+          <mxGeometry x="84" y="170" width="608" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="工作 60 分钟后" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=42;fontStyle=1;fontColor=#1F2A24;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="92" y="80" width="520" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="Mac 会认真请你休息" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=58;fontStyle=1;fontColor=#FF7A00;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="92" y="148" width="710" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="FlowBreak｜温柔但坚定的防久坐工具" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1F2A24;strokeColor=none;fontColor=#FFFFFF;fontSize=22;fontStyle=1;arcSize=50;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="94" y="268" width="418" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="60m Focus  →  5m Break" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1F2A24;fontColor=#1F2A24;fontSize=20;fontStyle=1;arcSize=50;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="532" y="268" width="256" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#A8E6CF;strokeColor=#1F2A24;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="900" y="0" width="383" height="383" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10201A;strokeColor=#FFFFFF;strokeWidth=2;arcSize=8;opacity=92;" vertex="1" parent="1">
+          <mxGeometry x="946" y="72" width="292" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FFF8;strokeColor=none;opacity=28;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="972" y="104" width="240" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="照片慢慢显影" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=31;fontStyle=1;fontColor=#FFFFFF;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="956" y="116" width="272" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="别只活在工作里" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=36;fontStyle=1;fontColor=#1F2A24;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="942" y="260" width="302" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="✦" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=28;fontColor=#FF7A00;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="786" y="54" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="✦" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=22;fontColor=#1F2A24;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="52" y="288" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="小帅随笔" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontColor=#444444;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="340" width="160" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

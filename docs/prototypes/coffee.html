@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Zen Mode - Paper &amp; Ink</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;600&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#e4e3d7",
+                        "on-tertiary-fixed-variant": "#364956",
+                        "on-surface": "#1b1c14",
+                        "inverse-primary": "#c8c6c5",
+                        "surface-bright": "#fbfaec",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#5f5e5e",
+                        "primary": "#131414",
+                        "surface-container-highest": "#e4e3d6",
+                        "surface-variant": "#e4e3d6",
+                        "secondary-container": "#e4e3d7",
+                        "on-primary-fixed-variant": "#474746",
+                        "surface-container-high": "#eae9dc",
+                        "primary-container": "#282828",
+                        "on-secondary-fixed-variant": "#46473f",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface-variant": "#444748",
+                        "surface-container-low": "#f5f4e7",
+                        "outline-variant": "#c4c7c7",
+                        "on-secondary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#e4e2e1",
+                        "on-secondary-container": "#64655c",
+                        "on-tertiary-fixed": "#091e2a",
+                        "secondary": "#5e5f56",
+                        "surface-dim": "#dbdbce",
+                        "on-tertiary-container": "#7e92a1",
+                        "tertiary": "#021521",
+                        "background": "#fbfaec",
+                        "primary-fixed-dim": "#c8c6c5",
+                        "on-background": "#1b1c14",
+                        "on-secondary-fixed": "#1b1c15",
+                        "surface-container": "#f0eee1",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#172a37",
+                        "secondary-fixed-dim": "#c7c7bc",
+                        "outline": "#747878",
+                        "inverse-surface": "#303128",
+                        "tertiary-fixed": "#d1e5f6",
+                        "inverse-on-surface": "#f2f1e4",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#b5c9d9",
+                        "on-primary-fixed": "#1b1c1c",
+                        "surface": "#fbfaec",
+                        "on-primary-container": "#908f8e",
+                        "on-error-container": "#93000a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter-grid": "24px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px",
+                        "margin-page": "40px",
+                        "unit": "4px",
+                        "stack-lg": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Noto Serif"],
+                        "body-lg": ["Work Sans"],
+                        "body-md": ["Work Sans"],
+                        "control-md": ["Work Sans"],
+                        "headline-xl": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"],
+                        "label-caps": ["Work Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["20px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "body-lg": ["17px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["15px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "control-md": ["13px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "headline-xl": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-lg": ["28px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.08em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Tactile Minimalism - Paper Texture Overlay */
+        .paper-texture {
+            position: relative;
+        }
+        .paper-texture::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 50;
+        }
+        /* Letterpress effect for active/pressed states */
+        .letterpress-inset {
+            box-shadow: inset 0 1px 2px rgba(27, 28, 20, 0.1), 0 1px 0 rgba(255, 255, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background h-full font-body-md text-body-md paper-texture flex flex-col justify-center items-center m-0 overflow-hidden select-none">
+<!-- Main Canvas -->
+<main class="flex flex-col items-center justify-center w-full h-full relative p-margin-page">
+<!-- Illustration / Central Focus -->
+<div class="mb-stack-lg relative flex items-center justify-center opacity-80">
+<!-- Decorative circle to anchor the illustration -->
+<div class="absolute w-64 h-64 border border-outline-variant rounded-full opacity-50"></div>
+<div class="absolute w-56 h-56 border border-outline-variant rounded-full opacity-30"></div>
+<!-- Minimalist Coffee Dripper Illustration (SVG representation for line art) -->
+<svg class="w-32 h-32 text-on-background z-10 stroke-current" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" viewbox="0 0 24 24">
+<!-- V60 Dripper Cone -->
+<path d="M4 8l6 12h4l6-12"></path>
+<!-- Filter paper edge -->
+<path d="M5 8h14" stroke-dasharray="1 1"></path>
+<!-- Dripper Base / Stand -->
+<path d="M3 8h18"></path>
+<path d="M10 20h4"></path>
+<!-- Steam / Heat waves -->
+<path d="M10 2c0 2-2 2-2 4s2 2 2 4" stroke-width="0.5"></path>
+<path d="M14 1c0 2-2 2-2 4s2 2 2 4" stroke-width="0.5"></path>
+<!-- Droplet -->
+<path d="M12 22v1" stroke-width="0.5"></path>
+</svg>
+</div>
+<!-- Meditative Text -->
+<h1 class="font-headline-xl text-headline-xl text-on-background mb-stack-md text-center opacity-90">
+            Breathe in... breathe out.
+        </h1>
+<!-- Timer -->
+<div class="font-headline-lg text-headline-lg text-secondary mt-stack-md tabular-nums tracking-widest opacity-80">
+            1:45 REMAINING
+        </div>
+</main>
+<!-- Emergency Unlock -->
+<div class="absolute bottom-margin-page right-margin-page">
+<button class="flex items-center gap-2 text-outline hover:text-on-surface transition-colors duration-300 opacity-40 hover:opacity-100 group">
+<span class="font-label-caps text-label-caps opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">EMERGENCY UNLOCK</span>
+<span class="material-symbols-outlined text-[16px]">lock_open_right</span>
+</button>
+</div>
+</body></html>

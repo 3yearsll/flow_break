@@ -1,0 +1,76 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "FlowBreak",
+  "version": "0.1.0",
+  "identifier": "com.flowbreak.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "trayIcon": {
+      "iconPath": "icons/tray-icon.png",
+      "iconAsTemplate": true,
+      "showMenuOnLeftClick": false,
+      "title": "FlowBreak",
+      "tooltip": "FlowBreak"
+    },
+    "security": {
+      "csp": null,
+      "assetProtocol": {
+        "enable": true,
+        "scope": []
+      }
+    },
+    "windows": [
+      {
+        "label": "main",
+        "title": "FlowBreak",
+        "url": "index.html#/",
+        "width": 320,
+        "height": 330,
+        "resizable": false,
+        "transparent": true,
+        "decorations": false,
+        "visible": false,
+        "skipTaskbar": true
+      },
+      {
+        "label": "settings",
+        "title": "FlowBreak",
+        "url": "index.html#/settings",
+        "width": 1100,
+        "height": 820,
+        "resizable": false,
+        "transparent": true,
+        "decorations": true,
+        "visible": false,
+        "skipTaskbar": false
+      },
+      {
+        "label": "lock",
+        "title": "FlowBreak",
+        "url": "index.html#/lock",
+        "resizable": false,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "visible": false,
+        "skipTaskbar": true
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["dmg", "app"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "category": "Productivity"
+  }
+}

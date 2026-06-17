@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Memory Mode Lock Screen - Paper &amp; Ink</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;600&amp;family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#e4e3d7",
+                    "on-tertiary-fixed-variant": "#364956",
+                    "on-surface": "#1b1c14",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-bright": "#fbfaec",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#5f5e5e",
+                    "primary": "#131414",
+                    "surface-container-highest": "#e4e3d6",
+                    "surface-variant": "#e4e3d6",
+                    "secondary-container": "#e4e3d7",
+                    "on-primary-fixed-variant": "#474746",
+                    "surface-container-high": "#eae9dc",
+                    "primary-container": "#282828",
+                    "on-secondary-fixed-variant": "#46473f",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#444748",
+                    "surface-container-low": "#f5f4e7",
+                    "outline-variant": "#c4c7c7",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "primary-fixed": "#e4e2e1",
+                    "on-secondary-container": "#64655c",
+                    "on-tertiary-fixed": "#091e2a",
+                    "secondary": "#5e5f56",
+                    "surface-dim": "#dbdbce",
+                    "on-tertiary-container": "#7e92a1",
+                    "tertiary": "#021521",
+                    "background": "#fbfaec",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-background": "#1b1c14",
+                    "on-secondary-fixed": "#1b1c15",
+                    "surface-container": "#f0eee1",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#172a37",
+                    "secondary-fixed-dim": "#c7c7bc",
+                    "outline": "#747878",
+                    "inverse-surface": "#303128",
+                    "tertiary-fixed": "#d1e5f6",
+                    "inverse-on-surface": "#f2f1e4",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#b5c9d9",
+                    "on-primary-fixed": "#1b1c1c",
+                    "surface": "#fbfaec",
+                    "on-primary-container": "#908f8e",
+                    "on-error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter-grid": "24px",
+                    "stack-md": "16px",
+                    "stack-sm": "8px",
+                    "margin-page": "40px",
+                    "unit": "4px",
+                    "stack-lg": "32px"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Noto Serif"
+                    ],
+                    "body-lg": [
+                            "Work Sans"
+                    ],
+                    "body-md": [
+                            "Work Sans"
+                    ],
+                    "control-md": [
+                            "Work Sans"
+                    ],
+                    "headline-xl": [
+                            "Noto Serif"
+                    ],
+                    "headline-lg": [
+                            "Noto Serif"
+                    ],
+                    "label-caps": [
+                            "Work Sans"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "20px",
+                            {
+                                    "lineHeight": "1.4",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-lg": [
+                            "17px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-md": [
+                            "15px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "control-md": [
+                            "13px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "headline-xl": [
+                            "40px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg": [
+                            "28px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.08em",
+                                    "fontWeight": "600"
+                            }
+                    ]
+            }
+        },
+        },
+      }
+    </script>
+<style>
+        body {
+            /* Applying tactile noise overlay globally */
+            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)" opacity="0.03"/%3E%3C/svg%3E');
+        }
+    </style>
+</head>
+<body class="bg-primary text-on-primary h-screen w-full overflow-hidden flex flex-col justify-between items-center relative">
+<!-- Intent: Memory Mode is a focused, immersive lock screen state. Navigation shell is suppressed. -->
+<!-- Top Status / Branding (Subtle) -->
+<header class="w-full flex justify-between items-center p-8 opacity-50 z-10">
+<div class="font-headline-md text-headline-md tracking-tight">Paper &amp; Ink</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[20px]" data-icon="battery_5_bar">battery_5_bar</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="wifi">wifi</span>
+</div>
+</header>
+<!-- Main Content Canvas - The "Developing" Image -->
+<main class="flex-1 w-full flex flex-col justify-center items-center relative px-margin-page">
+<!-- Image Container - Darkroom Vibe -->
+<div class="relative w-full max-w-2xl aspect-[3/4] md:aspect-square lg:aspect-[16/9] flex justify-center items-center overflow-hidden border border-outline/20 rounded-lg bg-surface-container-highest/5 p-4 shadow-[inset_0_1px_3px_rgba(0,0,0,0.8)]">
+<!-- Faint, grainy photograph developing -->
+<img alt="Faint image developing" class="w-full h-full object-cover opacity-30 grayscale contrast-125 sepia-[.1] mix-blend-screen filter transition-all duration-[5000ms] ease-in-out" data-alt="Monochrome, high-grain, low-contrast image of a dense pine forest emerging from deep shadows, reminiscent of a photographic print slowly developing in darkroom chemicals." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNhp8WcRbLoTLJ1_V8VVwGqiD2-ySlnl4sjMu4iN7iJCk93Hdlj80fksBeqZUdcxahfxd6IIpeHZk53TMo7_VHGhftURb9Igc-NHLMoxEjBg31CNHG9lA19ibJ2KlqBvIDcKD2yqZnH5ySh3Dj7uN5bsi_v_qX7J63y7xUQFLV50oMl9tvP9RrCnG0IEjoLI7HXXd969CrZkS9aT1Yesov_Xt3AN_moXWWZqj629kYS727E2-lTHtt0UVRfJHVkJbQJutuOYGrysY"/>
+<!-- Vignette overlay -->
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-transparent via-primary/50 to-primary pointer-events-none"></div>
+<!-- Progress / Focus indicator (Subtle corner brackets) -->
+<div class="absolute top-8 left-8 w-8 h-8 border-t border-l border-on-primary/30"></div>
+<div class="absolute top-8 right-8 w-8 h-8 border-t border-r border-on-primary/30"></div>
+<div class="absolute bottom-8 left-8 w-8 h-8 border-b border-l border-on-primary/30"></div>
+<div class="absolute bottom-8 right-8 w-8 h-8 border-b border-r border-on-primary/30"></div>
+</div>
+</main>
+<!-- Bottom Action / Timer Area -->
+<footer class="w-full flex flex-col items-center justify-end pb-16 z-10 space-y-stack-md">
+<!-- Timer -->
+<div class="font-headline-xl text-headline-xl text-on-primary tracking-tighter opacity-90 tabular-nums">
+            5:00
+        </div>
+<!-- Subtle Text -->
+<div class="font-body-md text-body-md text-on-primary/60 tracking-wide uppercase text-xs flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] animate-pulse" data-icon="blur_on">blur_on</span>
+            Developing a memory...
+        </div>
+<!-- Unlock hint (very subtle) -->
+<div class="mt-stack-lg opacity-30 hover:opacity-100 transition-opacity cursor-pointer flex flex-col items-center gap-1">
+<span class="material-symbols-outlined" data-icon="keyboard_arrow_up">keyboard_arrow_up</span>
+<span class="font-label-caps text-label-caps text-[10px]">Swipe to return</span>
+</div>
+</footer>
+</body></html>

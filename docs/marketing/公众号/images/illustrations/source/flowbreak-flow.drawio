@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net" modified="2026-06-16T00:00:00.000Z" agent="Codex" version="24.7.17">
+  <diagram id="flowbreak-flow" name="FlowBreak Flow">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F4FFF6;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1200" height="900" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="FlowBreak 如何把休息真正执行下去" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=40;fontStyle=1;fontColor=#1F2A24;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="160" y="70" width="880" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="不是更响的提醒，而是给休息加一点阻力和仪式感" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontColor=#476258;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="220" y="132" width="760" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="1&#xa;菜单栏静默倒计时" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A8DDBF;strokeWidth=3;arcSize=14;fontSize=24;fontStyle=1;fontColor=#1F2A24;spacing=14;" vertex="1" parent="1">
+          <mxGeometry x="80" y="250" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="2&#xa;3 分钟前软提醒" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A8DDBF;strokeWidth=3;arcSize=14;fontSize=24;fontStyle=1;fontColor=#1F2A24;spacing=14;" vertex="1" parent="1">
+          <mxGeometry x="365" y="250" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="3&#xa;到点进入全屏休息" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FFB266;strokeWidth=4;arcSize=14;fontSize=24;fontStyle=1;fontColor=#1F2A24;spacing=14;" vertex="1" parent="1">
+          <mxGeometry x="650" y="250" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="4&#xa;Zen 或 Memory Mode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A8DDBF;strokeWidth=3;arcSize=14;fontSize=24;fontStyle=1;fontColor=#1F2A24;spacing=14;" vertex="1" parent="1">
+          <mxGeometry x="935" y="250" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=3;strokeColor=#476258;" edge="1" parent="1" source="5" target="6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=3;strokeColor=#476258;" edge="1" parent="1" source="6" target="7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=3;strokeColor=#476258;" edge="1" parent="1" source="7" target="8">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="Memory Mode：本地照片像暗房一样慢慢显影" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#10201A;strokeColor=#10201A;arcSize=10;fontSize=26;fontStyle=1;fontColor=#FFFFFF;spacing=18;" vertex="1" parent="1">
+          <mxGeometry x="188" y="520" width="824" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="不上传 / 不分析 / 不同步" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6FFF0;strokeColor=#A8DDBF;strokeWidth=2;arcSize=50;fontSize=24;fontStyle=1;fontColor=#1F2A24;" vertex="1" parent="1">
+          <mxGeometry x="330" y="650" width="540" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="应急情况：长按 5 秒退出&#xa;普通点击不会误触" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF6E8;strokeColor=#FFB266;strokeWidth=3;arcSize=14;fontSize=24;fontStyle=1;fontColor=#1F2A24;spacing=14;" vertex="1" parent="1">
+          <mxGeometry x="188" y="745" width="350" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="休息完成：回到下一轮专注&#xa;让身体和注意力都回来" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#A8DDBF;strokeWidth=3;arcSize=14;fontSize=24;fontStyle=1;fontColor=#1F2A24;spacing=14;" vertex="1" parent="1">
+          <mxGeometry x="662" y="745" width="350" height="92" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=3;strokeColor=#476258;" edge="1" parent="1" source="12" target="13">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=3;strokeColor=#476258;" edge="1" parent="1" source="13" target="15">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

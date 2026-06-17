@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FlowBreak Preferences</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-container": "#e0e3e6",
+                    "on-primary-fixed-variant": "#414943",
+                    "primary-container": "#e8f0e8",
+                    "surface-container-high": "#e7e8e9",
+                    "surface-container-highest": "#e1e3e4",
+                    "surface-variant": "#e1e3e4",
+                    "on-secondary-fixed-variant": "#44474a",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f3f4f5",
+                    "on-surface-variant": "#434844",
+                    "inverse-primary": "#c0c9c1",
+                    "surface-bright": "#f8f9fa",
+                    "secondary-fixed": "#e0e3e6",
+                    "on-tertiary-fixed-variant": "#404754",
+                    "on-surface": "#191c1d",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#58605a",
+                    "primary": "#58605a",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#c4c7ca",
+                    "tertiary-container": "#e7eefe",
+                    "inverse-surface": "#2e3132",
+                    "outline": "#747874",
+                    "tertiary-fixed": "#dce2f3",
+                    "on-background": "#191c1d",
+                    "on-secondary-fixed": "#191c1e",
+                    "surface-container": "#edeeef",
+                    "on-primary-container": "#656d67",
+                    "on-error-container": "#93000a",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#c0c7d6",
+                    "on-primary-fixed": "#161d19",
+                    "surface": "#f8f9fa",
+                    "on-secondary-container": "#626567",
+                    "primary-fixed": "#dde5dd",
+                    "on-tertiary-fixed": "#151c27",
+                    "secondary": "#5c5f61",
+                    "surface-dim": "#d9dadb",
+                    "on-tertiary-container": "#656c79",
+                    "outline-variant": "#c4c7c2",
+                    "on-secondary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "primary-fixed-dim": "#c0c9c1",
+                    "tertiary": "#585f6c",
+                    "background": "#f8f9fa"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "padding-card": "24px",
+                    "unit": "8px",
+                    "element-gap": "12px",
+                    "gutter-grid": "24px",
+                    "margin-page": "40px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Manrope"],
+                    "body-main": ["Manrope"],
+                    "display-lg": ["Manrope"],
+                    "label-caps": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "letterSpacing": "0.03em", "fontWeight": "300"}],
+                    "body-main": ["15px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "0.02em", "fontWeight": "200"}],
+                    "label-caps": ["11px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        /* Custom scrollbar for an ethereal feel */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: rgba(116, 120, 116, 0.2); 
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(116, 120, 116, 0.4); 
+        }
+
+        /* Ethereal toggle switch */
+        .glass-toggle:checked {
+            background-color: #58605a; /* primary */
+        }
+        .glass-toggle:checked:after {
+            transform: translateX(100%);
+            border-color: white;
+        }
+        .glass-toggle {
+            appearance: none;
+            width: 36px;
+            height: 20px;
+            background-color: rgba(116, 120, 116, 0.2);
+            border-radius: 9999px;
+            position: relative;
+            cursor: pointer;
+            outline: none;
+            box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+            transition: background-color 0.3s ease;
+        }
+        .glass-toggle:after {
+            content: '';
+            position: absolute;
+            top: 2px;
+            left: 2px;
+            width: 16px;
+            height: 16px;
+            background-color: white;
+            border-radius: 50%;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-background min-h-screen flex items-center justify-center p-8 relative overflow-hidden text-on-surface font-body-main text-body-main selection:bg-primary-container selection:text-on-primary-container">
+<!-- Ambient Desktop Background Simulation -->
+<div class="absolute inset-0 z-0 pointer-events-none opacity-40 mix-blend-multiply" data-alt="soft blurred gradient background with ethereal sage and mist grey hues creating a calm spacious atmosphere" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCb3uebIFvaMc656Vlr5Y23r7boWfWR-48yVa_RsoDCVxlVGn6_jmgEkZVoe9315y3IntyqCfOF9VvI-PgqBw8wWvWvbaVTIZUbI9ZVImXtscL4ez6jCT61rkhUTzaLamzCbGj9E4ihnOh78rtDdoRomZgaornqUrZkO0OKCSLbfpqUotdmdC8H0Ghhpfzk-gG0lPUUpki3aksTlO3NjMKINSNBYcJmvz56ZK-aghkrUYJ2Ovy2kudi9e9PWzYuJWijhzqKJG3q_Xc'); background-size: cover; background-position: center;">
+</div>
+<!-- Main App Window (Preferences) -->
+<div class="relative z-10 w-full max-w-[1100px] h-[819px] min-h-[600px] flex rounded-[24px] overflow-hidden bg-surface-container-lowest/70 backdrop-blur-[40px] border border-white/40 shadow-[0_40px_80px_-20px_rgba(0,0,0,0.1),_inset_0_1px_1px_rgba(255,255,255,0.6)]">
+<!-- SideNavBar (from JSON) -->
+<aside class="flex flex-col p-6 space-y-2 h-screen w-64 border-r border-white/20 dark:border-white/10 bg-white/20 dark:bg-black/20 backdrop-blur-[50px] font-manrope antialiased tracking-wide shadow-[40px_0_60px_-15px_rgba(0,0,0,0.05)] shrink-0 z-20">
+<!-- Header -->
+<div class="flex items-center space-x-3 mb-8 px-2 mt-4">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-white/50 shadow-sm shrink-0">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="portrait of a young professional woman in soft studio lighting looking relaxed" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3d0G4U4EppVIsmTFGKukaSqHbKHNlq1FGvZJl1h9ze6GR44YPSXelmmT7Pjx2f8hTuojO6o57VUsaz3pfdZr6HQKCl342e0KadwY6jYBidp5QQlzQWALAd6y7s_C8gs4pPua2To6Y7riiTlY8ExSiTPdUeWkBZeGxrn6_25oSWCoGhhNx6X50GPIfTj-pMJ7LDH7RWY7J7Dcllt2wY--ZVkHoNkBp8xWjGe712nScDr9pxsEDWKNPGodn_dyI6f9kuZCCW_lD5m4"/>
+</div>
+<div>
+<div class="text-lg font-bold text-slate-900 dark:text-slate-100 leading-tight">Fog &amp; Glass</div>
+<div class="text-[11px] font-medium text-emerald-800/70 tracking-wider uppercase">Productivity</div>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav class="flex-1 space-y-1 mt-4">
+<a class="flex items-center space-x-3 px-3 py-2.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-white/30 dark:hover:bg-white/5 transition-all duration-300 scale-98 active:scale-95 group" href="#">
+<span class="material-symbols-outlined text-xl opacity-80 group-hover:opacity-100 transition-opacity">space_dashboard</span>
+<span class="font-medium text-[14px]">Dashboard</span>
+</a>
+<a class="flex items-center space-x-3 px-3 py-2.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-white/30 dark:hover:bg-white/5 transition-all duration-300 scale-98 active:scale-95 group" href="#">
+<span class="material-symbols-outlined text-xl opacity-80 group-hover:opacity-100 transition-opacity">auto_stories</span>
+<span class="font-medium text-[14px]">Library</span>
+</a>
+<a class="flex items-center space-x-3 px-3 py-2.5 rounded-lg text-slate-500 dark:text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-white/30 dark:hover:bg-white/5 transition-all duration-300 scale-98 active:scale-95 group" href="#">
+<span class="material-symbols-outlined text-xl opacity-80 group-hover:opacity-100 transition-opacity">waves</span>
+<span class="font-medium text-[14px]">Flow</span>
+</a>
+<!-- Active Tab -->
+<a class="flex items-center space-x-3 px-3 py-2.5 bg-white/40 dark:bg-white/10 text-emerald-900 dark:text-emerald-100 shadow-sm border border-white/30 rounded-lg scale-98 active:scale-95 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined text-xl icon-fill">settings</span>
+<span class="font-semibold text-[14px]">Settings</span>
+</a>
+</nav>
+</aside>
+<!-- Main Content Area (Preferences Canvas) -->
+<main class="flex-1 flex flex-col h-full bg-surface-container-lowest/40 backdrop-blur-md relative overflow-y-auto">
+<!-- Sticky Header -->
+<header class="sticky top-0 z-10 bg-surface-container-lowest/60 backdrop-blur-xl border-b border-white/20 pt-10 pb-6 px-12">
+<h1 class="font-headline-md text-headline-md text-on-surface">FlowBreak Preferences</h1>
+<p class="font-body-main text-body-main text-on-surface-variant mt-1 opacity-80">Configure your optimal environment for deep work.</p>
+</header>
+<!-- Scrollable Content Canvas -->
+<div class="p-12 space-y-12 pb-24">
+<!-- Section: Flow Timing (Bento Grid Style) -->
+<section>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant tracking-[0.15em] mb-4 pl-1">FLOW TIMING</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Primary Focus Card -->
+<div class="col-span-1 md:col-span-2 bg-white/30 backdrop-blur-[30px] border border-white/40 rounded-xl p-8 shadow-[0_8px_30px_rgba(0,0,0,0.02)] relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<div class="flex justify-between items-start mb-6 relative z-10">
+<div>
+<h3 class="font-body-main text-body-main font-medium text-on-surface">Deep Work Session</h3>
+<p class="text-sm text-on-surface-variant/70 mt-1">Duration before requiring a break.</p>
+</div>
+<span class="material-symbols-outlined text-primary/60">timer</span>
+</div>
+<div class="flex items-end space-x-4 relative z-10">
+<div class="relative w-32">
+<input class="w-full bg-surface-container-low/50 border-none border-b-2 border-primary/20 focus:border-primary focus:ring-0 text-3xl font-light text-on-surface px-0 py-2 transition-colors text-center" type="number" value="45"/>
+</div>
+<span class="font-body-main text-body-main text-on-surface-variant mb-2">minutes</span>
+</div>
+</div>
+<!-- Break Intervals Card -->
+<div class="col-span-1 flex flex-col gap-6">
+<!-- Short Break -->
+<div class="flex-1 bg-white/30 backdrop-blur-[30px] border border-white/40 rounded-xl p-6 shadow-[0_8px_30px_rgba(0,0,0,0.02)] flex flex-col justify-between hover:bg-white/40 transition-colors">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-body-main text-[13px] font-medium text-on-surface">Short Break</h3>
+<span class="material-symbols-outlined text-sm text-on-surface-variant">coffee</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-light text-on-surface">5 <span class="text-xs text-on-surface-variant ml-1">min</span></span>
+<div class="flex space-x-1">
+<button class="w-6 h-6 rounded-full bg-surface-container hover:bg-secondary-container flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[14px]">remove</span></button>
+<button class="w-6 h-6 rounded-full bg-surface-container hover:bg-secondary-container flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[14px]">add</span></button>
+</div>
+</div>
+</div>
+<!-- Long Break -->
+<div class="flex-1 bg-white/30 backdrop-blur-[30px] border border-white/40 rounded-xl p-6 shadow-[0_8px_30px_rgba(0,0,0,0.02)] flex flex-col justify-between hover:bg-white/40 transition-colors">
+<div class="flex justify-between items-center mb-2">
+<h3 class="font-body-main text-[13px] font-medium text-on-surface">Long Break</h3>
+<span class="material-symbols-outlined text-sm text-on-surface-variant">weekend</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-light text-on-surface">15 <span class="text-xs text-on-surface-variant ml-1">min</span></span>
+<div class="flex space-x-1">
+<button class="w-6 h-6 rounded-full bg-surface-container hover:bg-secondary-container flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[14px]">remove</span></button>
+<button class="w-6 h-6 rounded-full bg-surface-container hover:bg-secondary-container flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[14px]">add</span></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Environment & Appearance -->
+<section>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant tracking-[0.15em] mb-4 pl-1">ENVIRONMENT</h2>
+<div class="bg-white/30 backdrop-blur-[30px] border border-white/40 rounded-xl shadow-[0_8px_30px_rgba(0,0,0,0.02)] overflow-hidden">
+<!-- List Item 1 -->
+<div class="p-6 border-b border-white/20 flex items-center justify-between hover:bg-white/10 transition-colors group">
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 rounded-full bg-primary-container/50 flex items-center justify-center border border-white/50 text-primary">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<div>
+<h3 class="font-body-main text-body-main font-medium text-on-surface">UI Theme</h3>
+<p class="text-[13px] text-on-surface-variant/80 mt-0.5">Match macOS system settings or force light/dark.</p>
+</div>
+</div>
+<div class="flex bg-surface-container-low/50 rounded-lg p-1 border border-white/30">
+<button class="px-3 py-1.5 rounded-md text-sm font-medium bg-white shadow-sm text-on-surface transition-all">System</button>
+<button class="px-3 py-1.5 rounded-md text-sm font-medium text-on-surface-variant hover:text-on-surface transition-all">Light</button>
+<button class="px-3 py-1.5 rounded-md text-sm font-medium text-on-surface-variant hover:text-on-surface transition-all">Dark</button>
+</div>
+</div>
+<!-- List Item 2 -->
+<div class="p-6 border-b border-white/20 flex items-center justify-between hover:bg-white/10 transition-colors">
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 rounded-full bg-surface-container/50 flex items-center justify-center border border-white/50 text-on-surface-variant">
+<span class="material-symbols-outlined">wallpaper</span>
+</div>
+<div>
+<h3 class="font-body-main text-body-main font-medium text-on-surface">Ambient Backdrop</h3>
+<p class="text-[13px] text-on-surface-variant/80 mt-0.5">Allow desktop wallpaper to blur through app windows.</p>
+</div>
+</div>
+<input checked="" class="glass-toggle" type="checkbox"/>
+</div>
+<!-- List Item 3 -->
+<div class="p-6 flex items-center justify-between hover:bg-white/10 transition-colors">
+<div class="flex items-center space-x-4">
+<div class="w-10 h-10 rounded-full bg-surface-container/50 flex items-center justify-center border border-white/50 text-on-surface-variant">
+<span class="material-symbols-outlined">volume_up</span>
+</div>
+<div>
+<h3 class="font-body-main text-body-main font-medium text-on-surface">Soft Chimes</h3>
+<p class="text-[13px] text-on-surface-variant/80 mt-0.5">Play a subtle singing bowl sound on transition.</p>
+</div>
+</div>
+<input checked="" class="glass-toggle" type="checkbox"/>
+</div>
+</div>
+</section>
+<!-- Section: Launch Behavior -->
+<section>
+<h2 class="font-label-caps text-label-caps text-on-surface-variant tracking-[0.15em] mb-4 pl-1">SYSTEM</h2>
+<div class="bg-white/30 backdrop-blur-[30px] border border-white/40 rounded-xl shadow-[0_8px_30px_rgba(0,0,0,0.02)] p-6 flex items-center justify-between">
+<div>
+<h3 class="font-body-main text-body-main font-medium text-on-surface">Launch at Login</h3>
+<p class="text-[13px] text-on-surface-variant/80 mt-1 max-w-md">Automatically start FlowBreak quietly in the menu bar when you turn on your computer.</p>
+</div>
+<input class="glass-toggle" type="checkbox"/>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>
